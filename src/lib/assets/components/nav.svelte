@@ -14,6 +14,12 @@
       <a class="nav-link" href={resolve("/about")}>About</a>
     </li>
     <li><a class="nav-link" href={resolve("/contact")}>Contact</a></li>
+    <li>
+      <a class="nav-link" href={resolve("/battleship")}>Battleship</a>
+    </li>
+    <li>
+      <a class="nav-link" href={resolve("/users/login")}>Login</a>
+    </li>
   </ul>
 </nav>
 
