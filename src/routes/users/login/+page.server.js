@@ -1,5 +1,5 @@
 import { API_URL } from "#lib/server/api.js";
-import { redirect } from '@sveltejs/kit';
+import { redirect, fail } from '@sveltejs/kit';
 
 async function defaultActionsFunction({
     fetch, request, cookies
