@@ -32,6 +32,8 @@
 </script>
 
 <!-- <pre>{JSON.stringify(game, null, 2)}</pre> -->
+
+<h1>battleship gameId: {game._id}</h1>
 <div class="page">
   <div class="board">
     {#each game.board1 as row, rowIdx}

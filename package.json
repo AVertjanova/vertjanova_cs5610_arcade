@@ -23,6 +23,6 @@
 		"#lib/*": "./src/lib/*"
 	},
 	"dependencies": {
-		"@avertjanova/arcade-core": "^1.0.3"
+		"@avertjanova/arcade-core": "^1.2.0"
 	}
 }
