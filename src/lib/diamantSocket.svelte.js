@@ -12,6 +12,7 @@ let retryTimer = null;
 let socketTicket = null;
 
 export async function connect(url, gameId){
+    console.log("called connect")
     const res = await fetch("/ticket", {method: "POST"});
     if (!res.ok) return;
     const data = await res.json();
@@ -19,8 +20,8 @@ export async function connect(url, gameId){
     
     socketURL = url;
     socketGameId = gameId;
-    ws = new websocket(url + '?gameId=' + gameId);    //(url + '?gameId=' + gameId);
-    websocket.onOpen = handleOpen;
+    websocket = new WebSocket(url + '?gameId=' + gameId);    //(url + '?gameId=' + gameId);
+    websocket.onopen = handleOpen;
     websocket.onmessage = handleMessage;
 }
 
@@ -39,4 +40,10 @@ function handleMessage(event){
         liveGame.error = null;
     }
 
+}
+
+export function sendMessage(msg){
+    if(websocket && websocket.readyState === 1){
+        websocket.send(JSON.stringify(msg))
+    }
 }

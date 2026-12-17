@@ -25,7 +25,7 @@ async function defaultActionsFunction({
     cookies.set("sessionId", sessionId, {
         path: "/",  httpOnly: true, secure: true, sameSite: "lax", maxAge: 604800
     });
-    redirect(303, "/battleship")
+    redirect(303, "/")
 }
 
 export const actions = {
