@@ -13,3 +13,4 @@
   </label>
   <button type="submit">Login</button>
 </form>
+<a href="/auth/github">Login with GitHub</a>

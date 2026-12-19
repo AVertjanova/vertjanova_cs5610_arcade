@@ -24,8 +24,10 @@
       <li class="games-grid-link">
         <a href={resolve("/2048")}>2048</a>
       </li>
-      <li class="games-grid-link">Coming soon!</li>
-      <li class="games-grid-link">Coming soon!</li>
+      <li class="games-grid-link">
+        <a href={resolve("/battleship")}>Battleship</a>
+      </li>
+      <li class="games-grid-link"><a href={resolve("/diamant")}>Diamant</a></li>
     </ul>
   </section>
 </main>
